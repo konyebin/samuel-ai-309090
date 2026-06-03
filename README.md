@@ -1,6 +1,6 @@
-# Samuel's AI Journey — 30 · 60 · 90
+# ASE AI Journey — 30 · 60 · 90
 
-Personalized ASE AI enablement roadmap with scroll-driven phase panels.
+ASE AI enablement roadmap with scroll-driven phase panels.
 
 ## Local
 
