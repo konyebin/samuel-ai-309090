@@ -36,7 +36,7 @@
         if (rect.top <= viewportHeight * 0.5 && rect.bottom >= viewportHeight * 0.5) {
           activeTarget = panel.dataset.panel;
         }
-        if (!reducedMotion && panel.dataset.panel !== "hero") {
+        if (!reducedMotion && panel.dataset.panel !== "hero" && panel.dataset.panel !== "overview") {
           inner.style.setProperty("--pull-offset", "0");
           inner.style.setProperty("--pull-opacity", "1");
         }
